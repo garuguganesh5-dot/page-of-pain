@@ -58,7 +58,7 @@ let then = 0, acc = 0; function frame(now) {
 newSim(); measure();
 if (new URLSearchParams(location.search).has('share')) document.body.classList.add('share');
 (async () => {
-  try { await W.start($('#world'), { chase, bro: () => pull.click() }); } catch (e) { console.warn('3D is not available here:', e); root.classList.remove('js'); document.body.classList.remove('loading'); worlds.style.height = ''; [pitch, pad, talkBox, offer, ...rooms].forEach(q => q.removeAttribute('style')); return; }
+  try { if (!root.classList.contains('js')) throw 'no graphics chip, showing the flat page'; await W.start($('#world'), { chase, bro: () => pull.click() }); } catch (e) { console.warn('3D is not available here:', e); root.classList.remove('js'); document.body.classList.remove('loading'); worlds.style.height = ''; [pitch, pad, talkBox, offer, ...rooms].forEach(q => q.removeAttribute('style')); return; }
   ready = true; measure(); document.body.classList.remove('loading'); if (document.body.classList.contains('share')) W.skipIntro(); setTimeout(W.go, 250); then = performance.now(); requestAnimationFrame(frame);
 })();
 // for checking a scene by hand: SITE.at(y) jumps there and runs one second
