@@ -1,8 +1,10 @@
 # Page of Pain
 
+The website has moved to **https://pageofpain.github.io/**. This copy only forwards old links.
+
 A free rage platformer for Windows PC. 200 trap levels, 20 worlds, 20 bosses, and a guide called Bro who lies to you.
 
-**[Play the first traps and download the game](https://garuguganesh5-dot.github.io/page-of-pain/)**
+**[Play the first traps and download the game](https://pageofpain.github.io/)**
 
 ![The Page of Pain title in 3D, with the scribble monster and Bro behind the letters](img/share.jpg)
 
